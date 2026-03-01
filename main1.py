@@ -140,7 +140,7 @@ async def safe_edit(query, text, reply_markup=None):
         pass
 
 # إعدادات البوت
-TOKEN = "8653078106:AAExKb_61ifvuqFX1bkEv_KiB4R88iTm00k"
+TOKEN = "8057847150:AAE2GHy_1-bYUgq5OPujmwQ-Is3e00RI814"
 ADMIN_ID = 8272034065
 BOT_CHANNEL = "@A_R_W_A_16"
 
